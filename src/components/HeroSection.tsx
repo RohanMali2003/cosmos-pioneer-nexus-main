@@ -60,7 +60,7 @@ const HeroSection = () => {
             About
           </h2>
           <p className="font-lato text-base md:text-lg lg:text-xl text-muted-foreground leading-relaxed max-w-5xl mx-auto mb-12 text-justify md:text-center">
-            Space Axpo 2025 is an annual gathering of pioneers, visionaries, and innovators from across the globe,
+            Space Axpo 2025 is an annual gathering of pioneers, visionaries, and innovators from across the country,
             dedicated to pushing the boundaries of space exploration and technological advancement. Join us as we
             delve into groundbreaking research, discuss future missions, and showcase the next generation of cosmic
             innovations. This event is a unique platform for networking, collaboration, and inspiring the next era

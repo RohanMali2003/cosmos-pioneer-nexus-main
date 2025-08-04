@@ -29,7 +29,7 @@ const AxpoQuizzesSection = () => {
         },
         {
             title: "Pride English School",
-            description: "Date: Monday, 6th August, 2025.\n\nRound 1: Written Round\nRound 2: Buzzer Round",
+            description: "Date: Wednesday, 6th August, 2025.\n\nRound 1: Written Round\nRound 2: Buzzer Round",
             image: prideImage,
             imageAlt: "Pride English School astronomy challenge"
         },
