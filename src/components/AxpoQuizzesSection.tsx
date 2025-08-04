@@ -1,5 +1,9 @@
 import { useEffect, useState } from 'react';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
+import muktanganImage from '@/assets/muktangan.jpg';
+import prideImage from '@/assets/pride.png';
+import bharateImage from '@/assets/bharate.avif';
+import kvndaImage from '@/assets/kvndaschool.jpg';
 
 const AxpoQuizzesSection = () => {
     const [api, setApi] = useState<any>();
@@ -20,25 +24,25 @@ const AxpoQuizzesSection = () => {
         {
             title: "Muktangan English School",
             description: "Date: [Date to be announced]\n\nRound 1: Written Round\nRound 2: Buzzer Round",
-            image: "/src/assets/muktangan.jpg",
+            image: muktanganImage,
             imageAlt: "Muktangan English School space quiz"
         },
         {
             title: "Pride English School",
             description: "Date: Monday, 6th August, 2025.\n\nRound 1: Written Round\nRound 2: Buzzer Round",
-            image: "/src/assets/pride.png",
+            image: prideImage,
             imageAlt: "Pride English School astronomy challenge"
         },
         {
             title: "Bharate School",
             description: "Date: [Date to be announced]\n\nRound 1: Written Round\nRound 2: Buzzer Round",
-            image: "/src/assets/bharate.avif",
+            image: bharateImage,
             imageAlt: "Bharate School space science competition"
         },
         {
             title: "Kendriya Vidyalaya, Khadakwasla",
             description: "Date: [Date to be announced]\n\nRound 1: Written Round\nRound 2: Buzzer Round",
-            image: "/src/assets/kvndaschool.jpg",
+            image: kvndaImage,
             imageAlt: "Kendriya Vidyalaya rocket science challenge"
         }
     ];

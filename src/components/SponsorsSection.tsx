@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
+import pustakwaleLogo from '@/assets/pustakwale.png';
 
 const SponsorsSection = () => {
     const [api, setApi] = useState<any>();
@@ -20,7 +21,7 @@ const SponsorsSection = () => {
     const sponsors = [
         {
             name: "Pustakwale",
-            logo: "/src/assets/pustakwale.png", // Replace with actual Pustakwale logo
+            logo: pustakwaleLogo, // Replace with actual Pustakwale logo
             description: "PustakWale has been bringing books directly to communities—housing complexes, workplaces, and schools—since 2020, inspiring everyone to bond over reading and sparking lively discussions.",
             website: "https://pustakwale.net/"
         },
