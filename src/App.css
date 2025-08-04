@@ -1,0 +1,7 @@
+/* Space Axpo 2025 - Custom Styles */
+/* All styles are managed through the design system in index.css */
+
+#root {
+  min-height: 100vh;
+  overflow-x: hidden;
+}

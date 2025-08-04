@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Space Axpo Design System - Dark Theme */
+    --background: 220 30% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 25% 15%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 15 16% 22%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Cosmic Color Palette */
+    --primary: 224 76% 48%;
+    --primary-foreground: 210 40% 98%;
+    --primary-glow: 224 76% 68%;
+
+    --secondary: 280 66% 35%;
+    --secondary-foreground: 210 40% 98%;
+    --secondary-glow: 280 66% 55%;
+
+    --accent-blue: 204 100% 70%;
+    --accent-purple: 280 66% 55%;
+    --accent-cosmic: 320 100% 70%;
+
+    --muted: 217 32% 25%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 224 76% 48%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 32% 25%;
+    --input: 217 32% 25%;
+    --ring: 224 76% 48%;
+
+    --radius: 0.75rem;
+
+    /* Space-themed gradients */
+    --gradient-cosmic: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    --gradient-nebula: linear-gradient(45deg, hsl(var(--accent-blue)), hsl(var(--accent-purple)));
+    --gradient-hero: linear-gradient(180deg, transparent 0%, hsla(var(--background), 0.8) 100%);
+    
+    /* Glows and shadows */
+    --glow-primary: 0 0 30px hsl(var(--primary-glow) / 0.5);
+    --glow-secondary: 0 0 30px hsl(var(--secondary-glow) / 0.5);
+    --shadow-cosmic: 0 25px 50px -12px hsl(var(--primary) / 0.25);
+    --shadow-card: 0 10px 30px hsl(0 0% 0% / 0.4);
+
+    /* Typography scale */
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Lato', sans-serif;
+    --font-brand: 'Montserrat', sans-serif;
+
+    /* Animation durations */
+    --duration-fast: 0.2s;
+    --duration-normal: 0.3s;
+    --duration-slow: 0.5s;
+
+    /* Header height */
+    --header-height: 80px;
+
+    /* Sidebar variables (keeping for compatibility) */
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer components {
+  /* Space-themed utility classes */
+  .text-glow {
+    text-shadow: var(--glow-primary);
+  }
+
+  .text-glow-secondary {
+    text-shadow: var(--glow-secondary);
+  }
+
+  .bg-cosmic {
+    background: var(--gradient-cosmic);
+  }
+
+  .bg-nebula {
+    background: var(--gradient-nebula);
+  }
+
+  .shadow-cosmic {
+    box-shadow: var(--shadow-cosmic);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Smooth transitions */
+  .transition-smooth {
+    transition: all var(--duration-normal) cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .transition-glow {
+    transition: box-shadow var(--duration-normal) ease, transform var(--duration-fast) ease;
+  }
+
+  /* Hover effects */
+  .hover-lift:hover {
+    transform: translateY(-8px);
+  }
+
+  .hover-glow:hover {
+    box-shadow: var(--shadow-cosmic);
+  }
+
+  /* Planet animation */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(180deg); }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 0.8; }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 3s ease-in-out infinite;
+  }
+
+  /* Background star field */
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+  }
+
+  .animate-twinkle {
+    animation: twinkle 2s ease-in-out infinite;
+  }
+}
